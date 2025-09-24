@@ -21,5 +21,7 @@ How to run your script?:
 
 
 Challenges Faced and Solutions:
+
+
     Memory and Compatibility Issues: The biggest challenge was handling system-specific compatibility problems, particularly on Apple Silicon Macs where the transformers library can cause bus errors or memory alignment issues. I resolved this by implementing a dual-mode approach - users can choose between ML-powered descriptions or rule-based generation.
     Model Parameter Conflicts: Initially encountered warnings about conflicting max_length and max_new_tokens parameters in the Hugging Face transformers library. Fixed this by standardizing on max_new_tokens and ensuring all generation parameters are compatible with the chosen model architecture.
