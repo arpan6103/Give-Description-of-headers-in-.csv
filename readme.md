@@ -1,4 +1,5 @@
 Why DistilGPT-2 as model was the right choice? :
+
     1. Lightweight and Accessible
         Only ~300MB model size vs. larger GPT models that can be several GB
         Runs efficiently on CPU without requiring expensive GPU hardware
