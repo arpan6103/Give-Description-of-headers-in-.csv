@@ -1,0 +1,7 @@
+CSV Header Descriptions
+==================================================
+
+Invoice_ID → a unique invoice or bill identifier
+Vendor_Name → the name of a supplier or service provider
+Amount → a monetary value or financial amount
+Payment_Date → payment-related information or date
